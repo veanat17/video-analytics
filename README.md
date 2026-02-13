@@ -23,20 +23,22 @@
 
 ## 🏗️ Архитектура проекта
 
-
-📁 video-analytics/
-├── 📁 core/
-│   ├── 📄 config.py
-│   ├── 📄 detector.py
-│   └── 📄 processor.py
-├── 📁 gui/
-│   └── 📄 simple_gui.py
-├── 📁 utils/
-│   └── 📄 helpers.py
-├── 📄 main.py
-├── 📄 requirements.txt
-└── 📄 README.md
-
+📁video-analytics/
+│
+├── 📁core/
+│ ├── 📄config.py
+│ ├── 📄detector.py
+│ └── 📄processor.py
+│
+├── 📁gui/
+│ └── 📄simple_gui.py
+│
+├── 📁utils/
+│ └── 📄helpers.py
+│
+├── 📄main.py
+├── 📄requirements.txt
+└── README.md
 
 ## 🚀 Быстрый старт
 
